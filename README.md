@@ -47,7 +47,7 @@ mkdir -p "{{cookiecutter.app_name}}"/{models,repositories,services,schemas,route
 
 ```bash
 {
-    "module_name": "app_name"
+    "app_name": "app_name"
 }
 ```
 
