@@ -63,5 +63,6 @@ git push origin main
 ## Step 6: Use
 
 ```bash
-cokkiecutter https://github.com/your-username/fastapi-app-template.git
+cd project_folder
+cookiecutter https://github.com/Sahil-coder50/fastapi-app-template.git --output-dir app/modules
 ```
